@@ -39,3 +39,7 @@ kotlin {
 tasks.withType<Test> {
 	useJUnitPlatform()
 }
+
+springBoot {
+	mainClass.set("com.giacom.pi.light.LightApplicationKt")
+}
